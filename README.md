@@ -4,7 +4,7 @@ A modern, customizable password generator built with React and Vite that helps u
 
 ## Overview
 
-This is a web-based password generator application that provides an intuitive user interface for creating strong, random passwords. The application offers real-time password generation with customizable parameters including length, numbers, and special characters. Built with React 19 and styled with Tailwind CSS, it provides a responsive and modern user experience.
+This is a web-based rabdom password generator application that provides an intuitive user interface for creating strong, random passwords. The application offers real-time password generation with customizable parameters including length, numbers, and special characters. Built with React 19 and styled with Tailwind CSS, it provides a responsive and modern user experience.
 
 ## Purpose
 
